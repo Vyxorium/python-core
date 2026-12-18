@@ -1,0 +1,11 @@
+
+# Logs
+*.log
+
+# Environment / secrets 
+.env 
+.env.local
+
+
+# zed / IDE  
+*.zed
