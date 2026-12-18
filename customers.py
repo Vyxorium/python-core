@@ -1,13 +1,9 @@
 def main() ->None:
-    customers: list[str] = [
-        "rahul",
-        'raju', 
-        'arun'
-    ]
+    customers: list[str] = ["austin", "john", "jojo"]
 
-    customers.append('vishnu')
-    customers.append('cyon') #add customer
-    customers.remove ('raju') #remove customer 
+    customers.append("sarah")
+    customers.append('cyon')  # add customer
+    customers.remove("jojo")  # remove customer
     for customer in customers:
         print(customer)
 
