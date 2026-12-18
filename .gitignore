@@ -9,3 +9,4 @@
 
 # zed / IDE  
 *.zed
+.git-credentials
