@@ -12,7 +12,9 @@ def main() -> None:
     update_customer_phone(customers, "emily", "11100101011")
     search_customer(customers, "john")
 
-
+    add_customer(customers, "emily", "2342342", "abci")
+    add_customer(customers, "sophia", "203024023", "yyyyy")
+    print_customer(customers)
 def print_customer(customers: list[dict[str, str]]) -> None:
     for customer in customers:
         print(
@@ -43,6 +45,16 @@ def search_customer(customers: list[dict[str, str]], name: str) -> None:
             return
     print("search performed but customer not found !!")
 
+def add_customer(
+    customers: list[dict[str, str]], name: str, phone: str, business: str
+) -> None:
+    for customer in customers:
+        if customer["name"] == name:
+            print(f"\n\n\nthe customer {name:s} already exists")
+            return
+    customers.append({"name": name, "phone": phone, "business": business})
+    print(f"customer {name:s} added successfully!!")
+    print(customers[-1])
 
 if __name__ == "__main__":
     main()
