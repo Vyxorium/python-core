@@ -1,0 +1,2 @@
+name:Emily,phone:9876543210,business:ABC Store
+name:David,phone:9876543210,business:David Store
